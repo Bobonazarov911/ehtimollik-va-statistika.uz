@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .pdf-list {
+    height: 500px;
+    overflow-y: scroll; /* 🔥 scroll */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.pdf-list iframe {
+    width: 100%;
+    height: 400px;
+    border: none;
+}
+    </style>
+</head>
+<body>
+    <div class="pdf-list">
+    <iframe src="file1.pdf">salom</iframe>
+    <iframe src="file2.pdf"></iframe>
+    <iframe src="file3.pdf"></iframe>
+</div>
+</body>
+</html>
